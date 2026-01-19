@@ -1,0 +1,22 @@
+[
+    {
+        "name": "bob",
+        "skills": "html/css, javascript, php"
+    },
+    {
+        "name": "alice",
+        "skills": "python, c#"
+    },
+    {
+        "name": "charles",
+        "skills": "SQL, data_base, java"
+    },
+    {
+        "name": "john",
+        "skills": "flutter/dart"
+    },
+    {
+        "name": "OP",
+        "skills": "Full-stack developer"
+    }
+]

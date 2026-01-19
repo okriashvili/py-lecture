@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <!-- ჯინჯათი შემოტანილი მონაცემები შეგვიძლია ისევე გავსტილოთ როგორც htmlს ვსტილავთ, ან გარედან დავაკავშიროთ css ფაილი -->
+        <!-- <link rel="stylesheet" href="../css/style.css"> -->
+        <!-- მაგრამ უჯობესია რომ შემდეგი ლინკით დავაკავშიროთ css ფაილი -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Movies</title>
+    <style>
+        li {
+            color : red;
+        }
+    </style>
+</head>
+<body>
+    <h2>This is moveis page</h2>
+    <p>movies: {{movies | count }} </p>
+    <ul>
+        {% for movie in movies %}
+        <li>
+            ფილმი: {{ movie.title }} {{ new_lline }}  რეიტინგი: {{ movie.rating }}
+<!--            {{ movie }}-->
+        </li>
+        {% endfor %}
+
+    <p>20th cenruty movies: </p>
+    <ul>
+        {% for movie in movies %}
+            {% if movie.year > 2000 %}
+        <li>
+            {{movie.title}}
+        </li>
+            {% endif%}
+        {% endfor %}
+
+    </ul>
+
+
+    </ul>
+</body>
+</html>
+
+
+

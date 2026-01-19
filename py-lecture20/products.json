@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Laptop",
+        "price": 999.99
+    },
+    {
+        "name": "Smartphone",
+        "price": 399.99
+    },
+    {
+        "name": "Tablet",
+        "price": 299.99
+    }
+]

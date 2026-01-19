@@ -1,0 +1,20 @@
+{
+    "name": "John",
+    "lastname": "Smith",
+    "age": 23,
+    "gender": "Male",
+    "grades": [
+        10,
+        6,
+        8,
+        7,
+        9,
+        10,
+        10
+    ],
+    "course": {
+        "name": "Python",
+        "lecturer": "otar"
+    },
+    "is_active": true
+}
